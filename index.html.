@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111323">
+<title>For Prishu ji — A New Year Letter</title>
+<style>
+:root{--night:#111323;--panel:#1b1e34;--gold:#e8c98c;--rose:#f2b9c6;--cream:#fff7ed;--muted:#c9c4d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#39304b 0%,var(--night) 55%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#e8c98c 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:0 0,37px 53px}
+main{position:relative;max-width:850px;margin:auto;padding:24px 18px 70px}.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:50px 8px}.eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font:11px Arial,sans-serif}.moon{font-size:42px;margin:22px 0 5px;color:var(--gold);filter:drop-shadow(0 0 18px #e8c98c66)}h1{font-size:clamp(42px,10vw,76px);line-height:1.05;font-weight:400;margin:12px 0;color:var(--cream)}h1 span{color:var(--rose);font-style:italic}.subtitle{max-width:520px;color:var(--muted);font-size:17px}.year{font:12px Arial,sans-serif;letter-spacing:.35em;color:var(--gold);margin:26px 0}.btn{border:1px solid var(--gold);background:transparent;color:var(--cream);padding:13px 22px;border-radius:999px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s}.btn:hover{background:var(--gold);color:var(--night);transform:translateY(-2px)}section{margin:26px 0;padding:30px 24px;border:1px solid #e8c98c30;border-radius:22px;background:linear-gradient(145deg,#ffffff0b,#ffffff04);backdrop-filter:blur(8px)}.section-tag{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h2{font-size:clamp(27px,6vw,39px);font-weight:400;line-height:1.2;margin:8px 0 17px}p{color:var(--muted);font-size:16px}.letter{font-size:18px;color:var(--cream);line-height:1.9}.signature{color:var(--rose);font-style:italic;font-size:22px;margin-top:20px}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.reason{border:1px solid #e8c98c28;border-radius:15px;padding:17px;background:#ffffff07}.reason b{display:block;color:var(--rose);font-size:19px;font-weight:400;margin-bottom:5px}.reason span{font-size:14px;color:var(--muted)}.wish{padding:18px 0;border-bottom:1px solid #ffffff17;color:var(--cream)}.wish:last-child{border:0}.final{text-align:center;padding:40px 20px}.heart{font-size:30px;color:var(--rose);animation:pulse 1.8s infinite}@keyframes pulse{50%{transform:scale(1.15)}}footer{text-align:center;color:#aaa2b3;font:10px Arial,sans-serif;letter-spacing:.12em;margin-top:30px}.hidden{display:none}.reveal{margin-top:20px;border-left:2px solid var(--gold);padding:8px 0 8px 18px;text-align:left;color:var(--cream)}.spark{position:fixed;pointer-events:none;z-index:5;animation:fall 2.8s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(600deg);opacity:0}}
+@media(max-width:520px){main{padding:12px 14px 50px}.hero{min-height:82vh}.subtitle{font-size:15px}section{padding:24px 19px}.reasons{grid-template-columns:1fr}.letter{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">A little something, made with love</div>
+    <div class="moon">✧ ☾ ✧</div>
+    <h1>For <span>Prishu ji</span></h1>
+    <p class="subtitle">Before the year turns a new page, I wanted to pause and tell you how grateful I am that you are part of my life.</p>
+    <div class="year">A NEW CHAPTER · 2027</div>
+    <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+  </header>
+
+  <section id="letter">
+    <div class="section-tag">A letter for you</div>
+    <h2>Dear Prishu ji,</h2>
+    <div class="letter">
+      As this year comes to an end, I keep thinking about how lucky I am to have you in my life. Thank you for being you — for the little moments, the conversations, the smiles, and the comfort your presence brings.
+      <p class="letter">I may not always find the perfect words, but I hope you never doubt that you are appreciated. You make ordinary days feel a little more special, simply by being part of them.</p>
+      <p class="letter">I am grateful for every memory we have made and excited for all the new memories waiting ahead. I hope this coming year brings you peace, happiness, good health, beautiful surprises, and countless reasons to smile.</p>
+      <p class="letter">Whatever the new year brings, I hope you keep believing in yourself and never forget how wonderful you are.</p>
+    </div>
+    <div class="signature">With so much gratitude ♡</div>
+  </section>
+
+  <section>
+    <div class="section-tag">Little things that matter</div>
+    <h2>Reasons I'm grateful</h2>
+    <p>Some things deserve to be said, even when they may seem small.</p>
+    <div class="reasons">
+      <div class="reason"><b>Your presence</b><span>You bring warmth to moments just by being there.</span></div>
+      <div class="reason"><b>Your kindness</b><span>The little ways you care mean more than you know.</span></div>
+      <div class="reason"><b>Your smile</b><span>A simple reminder that a day can get brighter.</span></div>
+      <div class="reason"><b>Being yourself</b><span>You never need to be anyone other than you.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-tag">A few wishes for 2027</div>
+    <h2>May this year be gentle with you.</h2>
+    <div class="wish">✧ May your dreams find their way closer to you.</div>
+    <div class="wish">✧ May you have more peaceful days than stressful ones.</div>
+    <div class="wish">✧ May you always feel valued, supported, and loved.</div>
+    <div class="wish">✧ May we make more memories worth keeping.</div>
+  </section>
+
+  <section class="final">
+    <div class="heart">♡</div>
+    <div class="section-tag">One last thing</div>
+    <h2>My favourite part of this year?</h2>
+    <p>Having you in it.</p>
+    <button class="btn" id="surpriseBtn" onclick="reveal()">Tap for one last message</button>
+    <div class="reveal hidden" id="lastMessage">Thank you for being a part of my story, Prishu ji. Here's to a new year filled with more laughter, growth, kindness, and moments we'll remember. Happy New Year! ✨</div>
+  </section>
+  <footer>MADE ESPECIALLY FOR PRISHU JI · 2027</footer>
+</main>
+<script>
+function reveal(){
+ const msg=document.getElementById('lastMessage');msg.classList.remove('hidden');
+ document.getElementById('surpriseBtn').textContent='A little wish, just for you ♡';
+ for(let i=0;i<34;i++){const s=document.createElement('span');s.className='spark';s.textContent=['✦','✧','♡','·'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'vw';s.style.top='-20px';s.style.fontSize=(12+Math.random()*18)+'px';s.style.color=['#e8c98c','#f2b9c6','#fff7ed'][i%3];s.style.animationDelay=(Math.random()*.7)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600)}
+}
+</script>
+</body>
+</html>
